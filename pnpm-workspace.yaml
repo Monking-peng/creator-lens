@@ -1,0 +1,12 @@
+packages:
+  - apps/*
+
+overrides:
+  postcss: 8.5.10
+
+onlyBuiltDependencies:
+  - sharp
+  - unrs-resolver
+allowBuilds:
+  sharp: true
+  unrs-resolver: true

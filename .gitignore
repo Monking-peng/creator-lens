@@ -1,0 +1,17 @@
+.cache/
+.runtime/
+.env
+services/api/.env
+data/cloud-handoff/
+data/cloud-asr/
+data/imports/
+data/uploads/
+data/creator_lens.db
+models/
+node_modules/
+apps/web/.next/
+apps/web/tsconfig.tsbuildinfo
+services/api/.venv/
+services/api/data/
+__pycache__/
+*.pyc

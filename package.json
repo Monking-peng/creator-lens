@@ -1,0 +1,11 @@
+{
+  "name": "creator-lens",
+  "private": true,
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "dev": "pnpm --filter @creator-lens/web dev",
+    "build": "pnpm --filter @creator-lens/web build",
+    "lint": "pnpm --filter @creator-lens/web lint",
+    "test": "pnpm --filter @creator-lens/web test"
+  }
+}
